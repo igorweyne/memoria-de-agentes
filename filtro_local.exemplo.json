@@ -1,0 +1,5 @@
+{
+ "pastas_bloqueadas": ["projeto-da-escola"],
+ "caminhos_bloqueados": ["planilha de notas", "lista de presenca"],
+ "termos": ["nome da escola"]
+}

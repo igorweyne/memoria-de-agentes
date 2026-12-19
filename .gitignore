@@ -1,0 +1,23 @@
+# Segredos: chaves do Supabase, Voyage e Anthropic ficam só aqui, fora do Git
+.env
+.env.*
+!.env.exemplo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dados locais: fila, logs do hook e cópias de sessões nunca entram no Git
+fila/
+logs/
+dados/
+*.log
+*.jsonl
+
+# Pastas e termos da instituição: só no computador
+filtro_local.json
+
+# Testes e casos de avaliação ficam no repositório privado
+testes/
